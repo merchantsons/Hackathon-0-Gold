@@ -1,0 +1,60 @@
+# AI Employee — Gold Tier Dependencies
+# Install: pip install -r requirements.txt
+#
+# Python >= 3.10 required
+# Tested on Python 3.11, 3.12, 3.13
+
+# ── Core dependencies ─────────────────────────────────────────
+# Filesystem event monitoring for the Vault Watcher
+watchdog>=4.0.0
+
+# Environment variable loading (.env files)
+python-dotenv>=1.0.0
+
+# ── Silver Tier: Claude Code reasoning ───────────────────────
+# Claude API SDK (used by Claude Code for task classification,
+# email drafting, LinkedIn content, and CEO briefing)
+anthropic>=0.40.0
+
+# ── Silver Tier: Gmail Integration ────────────────────────────
+# Google Gmail API for email monitoring (gmail_watcher.py)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# ── Silver Tier: LinkedIn Browser Automation ──────────────────
+# Playwright for LinkedIn posting when API is unavailable
+# After pip install: run "playwright install chromium"
+playwright>=1.40.0
+
+# ── Silver Tier: HTTP Client ──────────────────────────────────
+# For LinkedIn API calls and any external HTTP requests
+httpx>=0.27.0
+
+# ── Gold Tier: Advanced Scheduling ───────────────────────────
+# For more sophisticated time-based task scheduling
+schedule>=1.2.0
+
+# ── Gold Tier: Twitter/X Integration ─────────────────────────
+# Twitter API v2 client (posting, metrics)
+# Used by social_media_mcp_server.py
+tweepy>=4.14.0
+
+# ── Gold Tier: Odoo Integration ──────────────────────────────
+# Odoo uses pure JSON-RPC (stdlib urllib) — no extra library needed.
+# odoo-client is optional; we use stdlib for zero-dependency Odoo calls.
+# If you prefer the official client: pip install odoo-client-lib
+
+# ── Gold Tier: Facebook/Instagram Graph API ───────────────────
+# The official SDK is optional; we use stdlib urllib for Graph API calls.
+# For richer SDK support (optional):
+# facebook-sdk>=3.0.0
+
+# ── Gold Tier: Process Management ────────────────────────────
+# psutil for process health monitoring in watchdog
+psutil>=5.9.0
+
+# ── Standard library modules (no install needed) ──────────────
+# os, sys, shutil, hashlib, logging, signal, json, argparse
+# pathlib, datetime, time, typing, smtplib, ssl, email
+# subprocess, collections, re, urllib, hmac — all stdlib

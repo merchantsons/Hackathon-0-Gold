@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+*.egg-info/
+.eggs/
+
+# AI Employee — Silver Tier secrets (NEVER commit these)
+credentials.json
+gmail_token.json
+linkedin_session/
+token.json
+*_token.json
+*_credentials.json
+client_secret*.json
+
+# Optional
+.venv/
+venv/
+*.log
+
+client_secret_253225770230-hehid767da5ip1jg5ldt05ba899akngd.apps.googleusercontent.com.json
+Hackathon-0.pdf
+ENV_CONFIGURATION.md
+say.md
+DEMO_STEP_BY_STEP.md
+DEMO_VIDEO_SCRIPT.md
+gmail_token.json

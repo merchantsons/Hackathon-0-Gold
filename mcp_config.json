@@ -1,0 +1,50 @@
+{
+  "_comment": "AI Employee Gold Tier — Claude Code MCP Configuration",
+  "_instructions": "Copy relevant sections to ~/.claude/mcp.json or your Claude Code MCP config",
+  "_note": "Replace D:/GIAIC/Extra/Hackathons - GIAIC/Hackathon-0-Gold with your actual path",
+
+  "servers": [
+    {
+      "name": "email",
+      "description": "Email MCP — send/draft emails via SMTP (Silver)",
+      "command": "python",
+      "args": ["D:/GIAIC/Extra/Hackathons - GIAIC/Hackathon-0-Gold/email_mcp_server.py"],
+      "env": {
+        "SMTP_HOST": "smtp.gmail.com",
+        "SMTP_PORT": "587",
+        "SMTP_USER": "your@gmail.com",
+        "SMTP_PASSWORD": "your_app_password_16chars"
+      }
+    },
+    {
+      "name": "odoo",
+      "description": "Odoo MCP — accounting & invoicing via JSON-RPC (Gold)",
+      "command": "python",
+      "args": ["D:/GIAIC/Extra/Hackathons - GIAIC/Hackathon-0-Gold/odoo_mcp_server.py"],
+      "env": {
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "odoo",
+        "ODOO_USERNAME": "admin",
+        "ODOO_PASSWORD": "admin",
+        "DEV_MODE": "true"
+      }
+    },
+    {
+      "name": "social-media",
+      "description": "Social Media MCP — Facebook/Instagram/Twitter posting (Gold)",
+      "command": "python",
+      "args": ["D:/GIAIC/Extra/Hackathons - GIAIC/Hackathon-0-Gold/social_media_mcp_server.py"],
+      "env": {
+        "FACEBOOK_PAGE_ID": "",
+        "FACEBOOK_ACCESS_TOKEN": "",
+        "INSTAGRAM_ACCOUNT_ID": "",
+        "TWITTER_API_KEY": "",
+        "TWITTER_API_SECRET": "",
+        "TWITTER_ACCESS_TOKEN": "",
+        "TWITTER_ACCESS_SECRET": "",
+        "TWITTER_BEARER_TOKEN": "",
+        "DEV_MODE": "true"
+      }
+    }
+  ]
+}

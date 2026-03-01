@@ -1,0 +1,24 @@
+{
+  "task_name": "demo_task",
+  "prompt": "Process all pending tasks in /Needs_Action and move them to /Done",
+  "status": "complete",
+  "iteration": 2,
+  "max_iterations": 3,
+  "created_at": "2026-02-23T00:13:15.934964",
+  "updated_at": "2026-02-23T00:13:18.943460",
+  "output_marker": "D:\\GIAIC\\Extra\\Hackathons - GIAIC\\Hackathon-0-Gold\\AI_Employee_Vault\\Done\\RW_DONE_demo_task.md",
+  "history": [
+    {
+      "iteration": 1,
+      "timestamp": "2026-02-23T00:13:15.936377",
+      "output_preview": "[DEV_MODE] Processing... iteration 1"
+    },
+    {
+      "iteration": 2,
+      "timestamp": "2026-02-23T00:13:18.938928",
+      "output_preview": "[DEV_MODE] Task completed successfully. <promise>TASK_COMPLETE</promise>"
+    }
+  ],
+  "completed_at": "2026-02-23T00:13:18.943402",
+  "completion_reason": "promise_tag_found"
+}
